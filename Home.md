@@ -1,9 +1,5 @@
 # Next Level: Front End
-This is an attempt to bring critical front end development knowledge together and provide a reference for those interested in making great interfaces.
-
-# Temporary Outline
-
-Next Level Front End Developer
+This is an attempt to bring critical front end development knowledge together and provide a reference for those interested in making great interfaces. I am also interested in initiated discussion of specific topics and extending my own knowledge.
 
 ### HTML
     1. Semantics
