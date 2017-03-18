@@ -1,32 +1,34 @@
 # Next Level: Front End
 This is an attempt to bring critical front end development knowledge together and provide a reference for those interested in making great interfaces. I am also interested in initiated discussion of specific topics and extending my own knowledge.
 
+
+
 ### HTML
-    1. [Semantics](https://github.com/StevenDufresne/Next-Level-Front-End/wiki/HTML---Semantics)
-    2. Validation
-    3. Accessibility
+* [Semantics](https://github.com/StevenDufresne/Next-Level-Front-End/wiki/HTML---Semantics)
+* Validation
+* Accessibility
 
 
 ### CSS
-    1. Basic Layouts
-    2. Best Practices
-    3. Animation
-    4. SASS
-    5. Methodology
+* Basic Layouts
+* Best Practices
+* Animation
+* SASS
+* Methodology
 
 
 ### Javascript
-    1. ES5/ES6
-    2. Patterns
-    3. Libraries
+* ES5/ES6
+* Patterns
+* Libraries
         * Angular
         * React
         * Ember
 
 ### Design
-    1. Material Design
+* Material
 
 ### Build Tooling
-    1. Gulp/Grunt
-    2. Webpack
+* Gulp/Grunt
+* Webpack
 
